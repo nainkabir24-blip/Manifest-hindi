@@ -1,3 +1,3 @@
-# Open-manifest
-Open manifest publishing website
+# Manifest-Hindi
+Manifest Hindi publishing website
 Testing automatic Cloudflare deployment.
