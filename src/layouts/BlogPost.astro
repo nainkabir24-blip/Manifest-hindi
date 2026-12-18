@@ -9,7 +9,17 @@ import Header from '../components/Header.astro';
 
 type Props = CollectionEntry<'blog'>['data'];
 
-const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
+const {
+  title,
+  description,
+  pubDate,
+  updatedDate,
+  heroImage,
+  ad1,
+  ad2,
+  ad3,
+  ad4,
+} = Astro.props;
 ---
 
 <html lang="hi">
@@ -71,7 +81,6 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
         overflow-wrap: break-word;
       }
 
-      /* Advertisement placements */
       .ad-slot {
         width: 100%;
         max-width: 760px;
@@ -136,49 +145,36 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
           </div>
         )}
 
-        
-<!-- Ad 1: Below main image -->
-<div class="ad-slot" id="ad-below-image">
-  <ins
-    style="width: 300px; height: 250px"
-    data-width="300"
-    data-height="250"
-    class="kcf915e11c0"
-    data-domain="//data527.click"
-    data-affquery="/9bc162a54ab2061479f9/cf915e11c0/?placementName=default"
-  >
-    <script src="//data527.click/js/responsive.js" async></script>
-  </ins>
-</div>
+        {ad1 && (
+          <div class="ad-slot" id="ad-below-image" set:html={ad1} />
+        )}
 
-
-              <!-- Actual article content -->
         <div class="prose">
           <slot />
         </div>
 
-        <!-- Ad 3: At the end of the article -->
-        <div class="ad-slot" id="ad-before-article-end">
-          <!-- Advertica ad code 3 goes here -->
-        </div>
+        {ad2 && (
+          <div class="ad-slot" id="ad-middle" set:html={ad2} />
+        )}
 
-    <!-- Ad 4: Immediately above footer -->
-    <div class="ad-slot ad-slot-footer" id="ad-above-footer">
-      <!-- Advertica ad code 4 goes here -->
-    </div>
+        {ad3 && (
+          <div class="ad-slot" id="ad-after-article" set:html={ad3} />
+        )}
+      </article>
+
+      {ad4 && (
+        <div class="ad-slot ad-slot-footer" id="ad-above-footer" set:html={ad4} />
+      )}
+    </main>
 
     <Footer />
 
     <script>
-      // Ad 2: Automatically position an ad halfway through the article.
+      // Move the already-rendered second ad into the middle of the article.
       const articleContent = document.querySelector('.prose');
+      const middleAd = document.querySelector('#ad-middle');
 
-      if (articleContent) {
-        const middleAd = document.createElement('div');
-        middleAd.className = 'ad-slot';
-        middleAd.id = 'ad-middle';
-        middleAd.innerHTML = '<!-- Advertica ad code 2 goes here -->';
-
+      if (articleContent && middleAd) {
         const contentBlocks = Array.from(articleContent.children);
 
         if (contentBlocks.length > 1) {
