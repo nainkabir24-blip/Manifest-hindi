@@ -71,6 +71,21 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
         overflow-wrap: break-word;
       }
 
+      /* Advertisement placements */
+      .ad-slot {
+        width: 100%;
+        max-width: 760px;
+        margin: 35px auto;
+        text-align: center;
+      }
+
+      .ad-slot-footer {
+        max-width: 900px;
+        margin: 20px auto 35px;
+        padding: 0 24px;
+        box-sizing: border-box;
+      }
+
       @media (max-width: 600px) {
         main {
           padding: 25px 19px 55px;
@@ -83,6 +98,10 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
         .prose {
           font-size: 19px;
           line-height: 1.9;
+        }
+
+        .ad-slot {
+          margin: 28px auto;
         }
       }
     </style>
@@ -117,12 +136,48 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
           </div>
         )}
 
+        <!-- Ad 1: Below main image -->
+        <div class="ad-slot" id="ad-below-image">
+          <!-- Advertica ad code 1 goes here -->
+        </div>
+
         <div class="prose">
           <slot />
+        </div>
+
+        <!-- Ad 3: At the end of the article -->
+        <div class="ad-slot" id="ad-before-article-end">
+          <!-- Advertica ad code 3 goes here -->
         </div>
       </article>
     </main>
 
+    <!-- Ad 4: Immediately above footer -->
+    <div class="ad-slot ad-slot-footer" id="ad-above-footer">
+      <!-- Advertica ad code 4 goes here -->
+    </div>
+
     <Footer />
+
+    <script>
+      // Ad 2: Automatically position an ad halfway through the article.
+      const articleContent = document.querySelector('.prose');
+
+      if (articleContent) {
+        const middleAd = document.createElement('div');
+        middleAd.className = 'ad-slot';
+        middleAd.id = 'ad-middle';
+        middleAd.innerHTML = '<!-- Advertica ad code 2 goes here -->';
+
+        const contentBlocks = Array.from(articleContent.children);
+
+        if (contentBlocks.length > 1) {
+          const middleIndex = Math.floor(contentBlocks.length / 2);
+          contentBlocks[middleIndex].after(middleAd);
+        } else {
+          articleContent.after(middleAd);
+        }
+      }
+    </script>
   </body>
 </html>
