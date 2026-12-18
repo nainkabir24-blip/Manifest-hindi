@@ -152,12 +152,15 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 </div>
 
 
+              <!-- Actual article content -->
+        <div class="prose">
+          <slot />
+        </div>
+
         <!-- Ad 3: At the end of the article -->
         <div class="ad-slot" id="ad-before-article-end">
           <!-- Advertica ad code 3 goes here -->
         </div>
-      </article>
-    </main>
 
     <!-- Ad 4: Immediately above footer -->
     <div class="ad-slot ad-slot-footer" id="ad-above-footer">
