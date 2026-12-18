@@ -4,7 +4,7 @@
 title: "आपका लेख"
 description: "लेख का विवरण"
 pubDate: 2026-12-18
-heroImage: "/images/hindim11.png"
+heroImage: "/images/hindim-11.png"
 ---
 
 
