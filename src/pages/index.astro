@@ -1,3 +1,4 @@
+
 ---
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
@@ -6,54 +7,103 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 ---
 
 <!doctype html>
-<html lang="en">
-	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
-	</head>
-	<body>
-		<Header />
-		<main>
-			<h1>🧑‍🚀 Hello, Astronaut!</h1>
-			<p>
-				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This
-				template serves as a lightweight, minimally-styled starting point for anyone looking to
-				build a personal website, blog, or portfolio with Astro.
-			</p>
-			<p>
-				This template comes with a few integrations already configured in your{' '}
-				<code>astro.config.mjs</code> file. You can customize your setup with{' '}
-				<a href="https://astro.build/integrations">Astro Integrations</a> to add tools like
-				Tailwind, React, or Vue to your project.
-			</p>
-			<p>Here are a few ideas on how to get started with the template:</p>
-			<ul>
-				<li>
-					Edit this page in <code>src/pages/index.astro</code>
-				</li>
-				<li>
-					Edit the site header items in <code>src/components/Header.astro</code>
-				</li>
-				<li>
-					Add your name to the footer in <code>src/components/Footer.astro</code>
-				</li>
-				<li>
-					Check out the included blog posts in <code>src/content/blog/</code>
-				</li>
-				<li>
-					Customize the blog post page layout in <code>src/layouts/BlogPost.astro</code>
-				</li>
-			</ul>
-			<p>
-				Have fun! If you get stuck, remember to{' '}
-				<a href="https://docs.astro.build/">read the docs</a> or{' '}
-				<a href="https://astro.build/chat">join us on Discord</a> to ask questions.
-			</p>
-			<p>
-				Looking for a blog template with a bit more personality? Check out{' '}
-				<a href="https://github.com/Charca/astro-blog-template">astro-blog-template</a> by{' '}
-				<a href="https://twitter.com/Charca">Maxi Ferreira</a>.
-			</p>
-		</main>
-		<Footer />
-	</body>
+<html lang="hi">
+  <head>
+    <BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: #fff;
+        color: #202020;
+        font-family: 'Noto Sans Devanagari', sans-serif;
+      }
+
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 85px 28px 100px;
+      }
+
+      .headline {
+        font-size: clamp(30px, 5vw, 48px);
+        line-height: 1.65;
+        font-weight: 800;
+        margin: 0 0 45px;
+        letter-spacing: -0.5px;
+      }
+
+      .content {
+        font-size: clamp(18px, 2.5vw, 22px);
+        line-height: 2.1;
+        font-weight: 400;
+      }
+
+      .content p {
+        margin: 0 0 30px;
+      }
+
+      .closing {
+        margin-top: 48px;
+        padding-top: 35px;
+        border-top: 1px solid #e8e8e8;
+        font-weight: 600;
+      }
+
+      @media (max-width: 600px) {
+        main {
+          padding: 55px 22px 75px;
+        }
+
+        .headline {
+          margin-bottom: 32px;
+          line-height: 1.6;
+        }
+
+        .content {
+          line-height: 2;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <Header />
+
+    <main>
+      <h1 class="headline">
+        आपका जीवन आपकी जिम्मेदारी है- अगर आप इसको नहीं समझेंगे तो दुनिया आपको अपने हिसाब से चलाएगी।
+      </h1>
+
+      <div class="content">
+        <p>
+          आप जीवन में जो विचार और भाव automatic कर देते हैं,
+          वो कैसे आपके सामने आता है, यही सिखाना उद्देश्य है।
+        </p>
+
+        <p>
+          आपके पास वर्तमान में एक चुनाव रहता है- आप जगत को क्या दे रहे हैं?
+          खुशी दे रहे हैं, मुस्कान दे रहे हैं- या कुछ मांग रहे हैं,
+          मानसिक माँग चल रही है कि कोई खुशी दे?
+        </p>
+
+        <p>
+          यही आपका जीवन आपको लौटा देगा।
+        </p>
+
+        <p class="closing">
+          हर ब्लॉग कुछ पुराना कचरा हटा देगा, और नए सुख आपके अंदर भर देगा,
+          शर्त यही है कि आप अपना जिम्मा उठाए खुद को खुश रखने का।
+        </p>
+      </div>
+    </main>
+
+    <Footer />
+  </body>
 </html>
