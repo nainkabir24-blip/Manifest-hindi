@@ -1,11 +1,18 @@
 
 
+
 ---
 title: "पैसा उनके पास क्यों नहीं आता जिन्हें उसकी जरूरत नहीं होत?"
 description: "और जिन्हें जरूरत नहीं होती उनके पास इतना कैसे होता है?"
 pubDate: 2026-12-18
 heroImage: "/folder/hindim-11.png"
+
+ad1: |
+  <ins style="width: 300px;height:250px" data-width="300" data-height="250" class="kcf915e11c0" data-domain="//data527.click" data-affquery="/9bc162a54ab2061479f9/cf915e11c0/?placementName=default">
+    <script src="//data527.click/js/responsive.js" async></script>
+  </ins>
 ---
+
 
 
 ## पैसा उनके पास ही क्यों आता है जो इसे खर्चना नहीं जानते और जिन्हें इसकी ज़रूरत नहीं है? और उन लोगों के पास क्यों नहीं आता जो इसे खर्चना जानते हैं और जिन्हें सही में इसकी ज़रूरत है?
