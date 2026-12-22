@@ -17,9 +17,7 @@ ad2: |
   </ins>
 
 ad3: |
-  <ins style="width: 300px;height:250px" data-width="300" data-height="250" class="de4c77fde8a" data-domain="//data527.click" data-affquery="/9bc162a54ab2061479f9/e4c77fde8a/?placementName=hindim11">
-    <script src="//data527.click/js/responsive.js" async></script>
-  </ins>
+ <ins style="width: 300px;height:250px" data-width="300" data-height="250" class="rbff0603e91" data-domain="//data527.click" data-affquery="/e2c33ae8c613049eb110/bff0603e91/?placementName=default"><script src="//data527.click/js/responsive.js" async></script></ins>
 ---
 
 
