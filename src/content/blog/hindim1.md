@@ -7,10 +7,16 @@ pubDate: 2026-12-18
 heroImage: "/folder/hindim-11.png"
 
 ad1: |
-  <ins style="width: 300px;height:250px" data-width="300" data-height="250" class="kcf915e11c0" data-domain="//data527.click" data-affquery="/9bc162a54ab2061479f9/cf915e11c0/?placementName=default">
-    <script src="//data527.click/js/responsive.js" async></script>
-  </ins>
-
+  <script>
+  atOptions = {
+    'key' : '6fac3ba0e2af6a7edbe59753ce1bb326',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/6fac3ba0e2af6a7edbe59753ce1bb326"></script>
 ad2: |
   <ins style="width: 300px;height:250px" data-width="300" data-height="250" class="afcd99a6af5" data-domain="//data527.click" data-affquery="/9bc162a54ab2061479f9/fcd99a6af5/?placementName=hindim1">
     <script src="//data527.click/js/responsive.js" async></script>
