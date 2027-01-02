@@ -8,13 +8,13 @@ heroImage: "/folder/hindim-11.png"
 
 ad1: |
   <script>
-  atOptions = {
-    'key' : '6fac3ba0e2af6a7edbe59753ce1bb326',
-    'format' : 'iframe',
-    'height' : 250,
-    'width' : 300,
-    'params' : {}
-  };
+    atOptions = {
+      'key' : '6fac3ba0e2af6a7edbe59753ce1bb326',
+      'format' : 'iframe',
+      'height' : 250,
+      'width' : 300,
+      'params' : {}
+    };
 </script>
 <script data-cfasync="false" src="https://bauval.org/22/6fac3ba0e2af6a7edbe59753ce1bb326"></script>
 ad2: |
